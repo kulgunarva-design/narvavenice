@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "martin-first-sauna",
+    "author": "Martin",
+    "date": "2026-12-06",
+    "title": {
+      "et": "Minu esimene saun Narva Veneetsias",
+      "ru": "Моя первая баня в Нарвской Венеции",
+      "en": "My First Sauna in Narva Venice"
+    },
+    "summary": {
+      "et": "Oma esimesel Narva-aastal jõudis Martin tuttavate kaudu jahutuskanali äärde omakäel ehitatud sauna. Seal ootasid teda kange leil ja veel tulisemad jutud Narva elust.",
+      "ru": "В свой первый год в Нарве Мартин через знакомых попал в самодельную баню у охлаждающего канала. Там его ждал крепкий пар и ещё более жаркие разговоры о жизни в Нарве.",
+      "en": "In his first year in Narva, Martin found his way to a hand-built sauna by the cooling canal. The sauna was hot, and the conversations about life in Narva were hotter still."
+    },
+    "body": {
+      "et": "See oli minu esimesel nn Narva-aastal. Tuttava-tuttava-tuttava kaudu leidsin lõpuks inimese, kellel on Narva Veneetsias - paigas, mis on terve omaette maailm - sauna. Päris sauna! Ja mitte lihtsalt sauna, vaid oma kätega ehitatud jahutuskanali ääres asuva sauna.\n\nTaksojuht teadis meist paremini, kuhu meid vaja viia. Kui väravatest ja hirmuäratavast valvurkoerast mööda saime, ootasid meid need päris Narva Veneetsia saunalised. Saun ise oli terav, mitte mingine spaasossutamine. Mõistagi käis leilitamise vahele toostid saunale ja saunaperemehele ning omatehtud kartulisalat.\n\nKuid leilist veel kuumemad olid jutud. Jah, just need kõige õigemad ja tulisemad saunajutud: elust Narvas, elust piiril ning elust Narva Veneetsias. Üks narvakaks saamise kriteerium sai selle külastusega täidetud.",
+      "ru": "Это было в мой первый, так сказать, нарвский год. Через знакомого знакомого знакомого я наконец нашёл человека, у которого в Нарвской Венеции — месте, которое само по себе целый мир, — есть баня. Настоящая баня! Да ещё и построенная своими руками, прямо у охлаждающего канала.\n\nТаксист лучше нас знал, куда ехать. За воротами и грозным сторожевым псом нас уже ждали завсегдатаи нарвско-венецианской бани. Жар был что надо — никакого спа-баловства. Между заходами в парилку, конечно, поднимали тосты за баню и за хозяина и угощались домашним картофельным салатом.\n\nНо жарче пара были разговоры. Да, те самые настоящие, горячие банные разговоры — о жизни в Нарве, о жизни на границе и о жизни в Нарвской Венеции. После этого визита я мог поставить галочку напротив одного из условий, чтобы стать своим в Нарве.",
+      "en": "It was during what I call my first Narva year. Through a friend of a friend of a friend, I finally found someone with a sauna in Narva Venice, a place that’s a whole world of its own. A proper sauna! And it was one he’d built himself, right by the cooling canal.\n\nThe taxi driver knew better than we did where to take us. Once we got past the gates and a fearsome guard dog, the Narva Venice sauna regulars were there waiting for us. The heat had a real bite to it. Between rounds in the sauna, of course, there were toasts to the sauna and its host, and homemade potato salad.\n\nBut the conversations were even hotter than the steam. Those were proper, spirited sauna conversations about life in Narva, life on the border, and life in Narva Venice. After that visit, I could tick off one of the requirements for becoming a Narva local."
+    }
+  }
+]
